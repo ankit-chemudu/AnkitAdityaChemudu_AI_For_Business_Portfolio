@@ -26,11 +26,13 @@ I used generative AI as a learning aid when I needed help understanding a concep
   SMS spam detection with text preprocessing, Bag-of-Words features, and held-out evaluation.<br>
 
 ## Link to the Project Notebooks<br>
+[Module 1 assignment (PDF)](./Module%201%20Assignment%20-%20Machine%20Learning%20Review.pdf)<br>
+
 [Open all seven projects, including the Project 1 Word report, in Google Drive](https://drive.google.com/drive/folders/1bwVDtERgCiGKIcLfbAYwlEfzF3divsQw)<br>
 
-- Project 2: [GitHub notebook](./03_classification_Chemudu.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1kCrVhbIOJO-njrhxJRRNCaF_iX5fZhNH?usp=sharing)<br>
-- Project 3: [GitHub notebook](./05_support_vector_machines.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1hRGb-gdFdOrdYmGFJkZbgk_8r2f9LRxQ?usp=sharing)<br>
-- Project 4: [GitHub notebook](./06_decision_trees.ipynb) · [Open in Colab](https://colab.research.google.com/drive/19X8mO6YSGficizoclhXmTLJOBUpNCGKr?usp=sharing)<br>
-- Project 5: [GitHub notebook](./Module%205%20Assignment%20on%20Dimensionality%20Reduction.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1RzBEwP4NZfZwD9N9_y-paroeZpUIFyRg?usp=sharing)<br>
-- Project 6: [GitHub notebook](./10_neural_nets_with_keras.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1UEQ7KbYR-BiUaQtt_8C1D_qs2AadLedJ?usp=sharing)<br>
-- Project 7: [GitHub notebook](./Chapter_16_SMS_Spam_Classification.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1SrrDBWDXjwEm5r3XzOGo9kWszRmzlhac?usp=sharing)<br>
+- Project 2: [GitHub notebook](./Module%202%20Assignment%20-%20Classification.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1kCrVhbIOJO-njrhxJRRNCaF_iX5fZhNH?usp=sharing)<br>
+- Project 3: [GitHub notebook](./Module%203%20Assignment%20-%20Support%20Vector%20Machines.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1hRGb-gdFdOrdYmGFJkZbgk_8r2f9LRxQ?usp=sharing)<br>
+- Project 4: [GitHub notebook](./Module%204%20Assignment%20-%20Decision%20Trees.ipynb) · [Open in Colab](https://colab.research.google.com/drive/19X8mO6YSGficizoclhXmTLJOBUpNCGKr?usp=sharing)<br>
+- Project 5: [GitHub notebook](./Module%205%20Assignment%20-%20Dimensionality%20Reduction.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1RzBEwP4NZfZwD9N9_y-paroeZpUIFyRg?usp=sharing)<br>
+- Project 6: [GitHub notebook](./Module%206%20Assignment%20-%20Artificial%20Neural%20Networks.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1UEQ7KbYR-BiUaQtt_8C1D_qs2AadLedJ?usp=sharing)<br>
+- Project 7: [GitHub notebook](./Module%207%20Assignment%20-%20Natural%20Language%20Processing.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1SrrDBWDXjwEm5r3XzOGo9kWszRmzlhac?usp=sharing)<br>
